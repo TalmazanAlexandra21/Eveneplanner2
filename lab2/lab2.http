@@ -1,6 +1,19 @@
-@lab2_HostAddress = http://localhost:5082
+@lab2_HostAddress = http://localhost:7037
 
-GET {{lab2_HostAddress}}/weatherforecast/
-Accept: application/json
+GET {{lab2_HostAddress}}/Event/Index
+Accept: text/html
 
 ###
+
+GET {{lab2_HostAddress}}/Event/About
+Accept: text/html
+
+###
+
+GET {{lab2_HostAddress}}/Event/Contact
+Accept: text/html
+
+###
+
+GET {{lab2_HostAddress}}/Event/FAQ
+Accept: text/html

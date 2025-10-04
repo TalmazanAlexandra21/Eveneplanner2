@@ -2,7 +2,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace lab2.Controllers
 {
-    public class HomeController : Controller
+    public class EventController : Controller
     {
         public IActionResult Index()
         {
@@ -20,6 +20,11 @@ namespace lab2.Controllers
         }
 
         public IActionResult FAQ()
+        {
+            return View();
+        }
+
+        public IActionResult Termeni()
         {
             return View();
         }
